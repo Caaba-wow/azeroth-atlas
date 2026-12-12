@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Azeroth Atlas — WoW Forever</title>
+<style>
+:root{--bg:#090d13;--panel:#111a25;--panel2:#172332;--gold:#e5b85c;--muted:#9aabba;--line:#263648;--text:#edf3f7;--green:#65d69a;--blue:#70b9ff;--red:#ff8585;--purple:#c3a0ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1b2b3b 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif}
+header{padding:24px clamp(16px,4vw,48px) 18px;border-bottom:1px solid var(--line);background:#0b111bd9;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px}.crest{width:48px;height:48px;border:1px solid #80632f;border-radius:13px;background:linear-gradient(145deg,#493718,#171d25);display:grid;place-items:center;font-size:26px;box-shadow:0 0 25px #dca83a22}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}.brand h1{font:700 clamp(22px,3vw,32px)/1.1 Georgia,serif;margin:3px 0}.brand p{margin:5px 0 0;color:var(--muted);font-size:13px}.toplinks{display:flex;gap:9px;flex-wrap:wrap}a.btn,button{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:650;cursor:pointer}a.btn.primary{background:linear-gradient(135deg,#b98935,#72501e);border-color:#d6a64c;color:#160f05}.lang-btn{padding:8px 11px;border-radius:9px;font-size:12px}.lang-btn.active{border-color:var(--gold);color:var(--gold);box-shadow:0 0 0 1px #e5b85c33 inset}
+main{padding:22px clamp(12px,3vw,36px) 40px;max-width:1800px;margin:auto}.intro{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:16px;flex-wrap:wrap}.intro h2{font:700 23px Georgia,serif;margin:0 0 5px}.intro p{margin:0;color:var(--muted)}.status{font-size:12px;color:var(--green);border:1px solid #285941;background:#10251c;padding:7px 11px;border-radius:99px}
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:16px}.side{display:flex;flex-direction:column;gap:13px}.card{background:linear-gradient(180deg,#14202c,#101822);border:1px solid var(--line);border-radius:15px;padding:15px;box-shadow:0 12px 30px #0003}.card h3{margin:0 0 11px;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--gold)}.layers{display:grid;grid-template-columns:1fr 1fr;gap:8px}.layer{display:flex;align-items:center;gap:8px;background:#0d151e;border:1px solid #253548;border-radius:9px;padding:9px 8px;font-size:12px;color:#dce6ee}.dot{width:10px;height:10px;border-radius:50%;flex:none}.service{background:#0d151e;border:1px solid #253548;padding:10px;border-radius:10px;margin:7px 0}.service b{display:block;font-size:13px}.service span{color:var(--muted);font-size:12px}.note{font-size:12px;color:var(--muted);margin:10px 0 0}.mapbox{min-width:0;background:#0c131c;border:1px solid #344355;border-radius:16px;overflow:hidden;box-shadow:0 20px 50px #0005}.maphead{padding:12px 15px;display:flex;justify-content:space-between;align-items:center;gap:10px;background:#121d29;border-bottom:1px solid var(--line);flex-wrap:wrap}.maphead strong{font:700 17px Georgia,serif}.maphead span{font-size:12px;color:var(--muted)}.map-launch{min-height:min(76vh,850px);display:flex;align-items:center;justify-content:center;text-align:center;padding:32px;background:radial-gradient(ellipse at 50% 40%,#20364a 0,#101a26 48%,#0b121b 100%);position:relative;overflow:hidden}.map-launch:before{content:"⚔";position:absolute;font-size:clamp(180px,30vw,420px);color:#e5b85c0b;transform:rotate(-18deg);pointer-events:none}.map-inner{position:relative;max-width:620px}.map-emblem{font-size:64px;filter:drop-shadow(0 8px 20px #0008)}.map-inner h2{font:700 clamp(25px,4vw,40px) Georgia,serif;margin:12px 0;color:#f5d38a}.map-inner p{color:#b4c3d1;margin:0 auto 22px;max-width:520px}.map-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.map-actions .btn{padding:13px 18px}.fallback{padding:12px 15px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.fallback a{color:var(--gold)}.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}.quick a{display:block;text-decoration:none;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px}.quick b{display:block;margin-bottom:3px}.quick small{color:var(--muted)}footer{margin-top:20px;color:#8293a4;font-size:12px;text-align:center}.creator-credit{display:inline-flex;align-items:center;gap:7px;margin-top:8px;padding:5px 10px;border:1px solid #80632f;border-radius:999px;background:#241d12;color:#f0c66c;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.creator-credit span{color:#fff1cf}.tag{display:inline-block;font-size:10px;padding:3px 6px;border-radius:5px;background:#27384a;color:#cbd8e4;margin-left:5px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr}.mapbox{grid-row:1}.quick{grid-template-columns:1fr 1fr}.map-launch{min-height:60vh}}
+@media(max-width:560px){.side{display:flex}.quick{grid-template-columns:1fr 1fr}.maphead span{display:none}.map-launch{min-height:55vh;padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="crest">⚔</div><div><div class="eyebrow">Classic+ • World Atlas</div><h1>AZEROTH ATLAS <span style="color:var(--gold)">/ FOREVER</span></h1><p>Tu mapa de viaje, servicios, profesiones y exploración.</p><div class="creator-credit">✦ <span>Hecho por Caaba</span></div></div></div><div class="toplinks"><button class="lang-btn" id="lang-es" type="button" aria-label="Español">ES</button><button class="lang-btn" id="lang-en" type="button" aria-label="English">EN</button><a class="btn" href="https://wow-forever.gg/atlas/" target="_blank" rel="noopener">Atlas oficial Forever ↗</a><a class="btn primary" href="https://foreverwowmap.com/" target="_blank" rel="noopener">Abrir mapa completo ↗</a></div></header>
+<main><div class="intro"><div><h2>Explora Azeroth sin perder tiempo</h2><p>Abre el mapa completo de WoW Forever en una pestaña propia. Así evitas el bloqueo de conexión de los mapas externos.</p></div><div class="status">● Datos y mapa externos · WoW Forever</div></div>
+<div class="layout"><aside class="side">
+<section class="card"><h3>🧭 Leyenda rápida</h3><div class="layers">
+<div class="layer"><i class="dot" style="background:#e5b85c"></i>Reparación</div><div class="layer"><i class="dot" style="background:#70b9ff"></i>Vuelos</div>
+<div class="layer"><i class="dot" style="background:#65d69a"></i>Posadas</div><div class="layer"><i class="dot" style="background:#ff8585"></i>Subastas</div>
+<div class="layer"><i class="dot" style="background:#c3a0ff"></i>Entrenadores</div><div class="layer"><i class="dot" style="background:#d7e2eb"></i>Vendedores</div>
+<div class="layer"><i class="dot" style="background:#d79b5d"></i>Mazmorras</div><div class="layer"><i class="dot" style="background:#83c8c0"></i>Minerales/Hierbas</div></div><p class="note">Colores orientativos de esta guía; los iconos y colores exactos dependen de la capa del mapa.</p></section>
+<section class="card"><h3>🔧 Servicios que buscar</h3>
+<div class="service"><b>⚒ Reparadores</b><span>Para reparar armas y armadura. Activa “Repair vendors”.</span></div>
+<div class="service"><b>🏦 Banco y subastas</b><span>Guardar objetos, comprar y vender materiales.</span></div>
+<div class="service"><b>✈ Maestros de vuelo</b><span>Conectar rutas entre zonas y ciudades.</span></div>
+<div class="service"><b>🧪 Profesiones</b><span>Entrenadores de Minería, Ingeniería y demás oficios.</span></div>
+<div class="service"><b>🍺 Posadas y buzones</b><span>Descansar, establecer hogar y recoger correo.</span></div></section>
+<section class="card"><h3>🗺 Cómo usar el mapa</h3><ol style="padding-left:18px;margin:0;font-size:12px;color:#c8d4df"><li>Busca una zona, NPC o ciudad en el buscador del mapa.</li><li>Activa “Repair vendors” para localizar reparadores.</li><li>Activa “Flight masters”, “Dungeons”, “Trainers” o “Ore”.</li><li>Pulsa un marcador para ver nombre y detalles.</li><li>Usa el planificador de rutas si está disponible.</li></ol><p class="note">Al abrir el mapa externo podrás activar y desactivar sus capas desde su propio panel.</p></section>
+</aside>
+<section class="mapbox"><div class="maphead"><strong>🌍 Mapa interactivo de Azeroth</strong><span>Kalimdor · Reinos del Este · Zonas y servicios</span><a class="btn" style="padding:7px 10px;font-size:12px" href="https://foreverwowmap.com/" target="_blank" rel="noopener">Pantalla completa ↗</a></div><div class="map-launch"><div class="map-inner"><div class="map-emblem">🗺️</div><div class="eyebrow">Azeroth • Classic+</div><h2>Tu aventura empieza aquí</h2><p>El mapa de WoW Forever bloquea la carga dentro de páginas externas. Ábrelo directamente para usar el mapa real con zoom, buscador, rutas y marcadores de servicios.</p><div class="map-actions"><a class="btn primary" href="https://foreverwowmap.com/" target="_blank" rel="noopener">🌍 Abrir mapa interactivo ↗</a><a class="btn" href="https://wow-forever.gg/atlas/" target="_blank" rel="noopener">Consultar Atlas Forever ↗</a></div></div></div><div class="fallback">Se abre en una pestaña nueva porque el proveedor del mapa impide la inserción mediante iframe. El mapa conserva todas sus funciones en su web original.</div></section></div>
+<div class="quick"><a href="https://foreverwowmap.com/" target="_blank" rel="noopener"><b>🛠 Reparadores y servicios</b><small>Reparación, bancos, subastas, buzones y vendedores.</small></a><a href="https://foreverwowmap.com/" target="_blank" rel="noopener"><b>⛏ Minería y herboristería</b><small>Filtra nodos de mena y hierbas por tipo.</small></a><a href="https://wowmap.gg/maps/forever/" target="_blank" rel="noopener"><b>📍 NPC y entrenadores</b><small>Buscador alternativo de NPC, profesiones y clases.</small></a><a href="https://utils.im/en/wowforever/towns" target="_blank" rel="noopener"><b>🏘 Mapas de ciudades</b><small>Localiza NPC concretos dentro de pueblos y capitales.</small></a></div>
+<footer>Hecho por Caaba · Proyecto comunitario no oficial. World of Warcraft y sus recursos pertenecen a sus respectivos titulares. Las ubicaciones pueden variar; algunos marcadores proceden de datos Classic y no de avistamientos confirmados en Forever.</footer>
+</main>
+<script>
+(() => {
+  const translations = {
+    "Tu mapa de viaje, servicios, profesiones y exploración.": "Your atlas for travel, services, professions and exploration.",
+    "Hecho por Caaba": "Made by Caaba",
+    "Explora Azeroth sin perder tiempo": "Explore Azeroth without wasting time",
+    "Abre el mapa completo de WoW Forever en una pestaña propia. Así evitas el bloqueo de conexión de los mapas externos.": "Open the full WoW Forever map in its own tab. This avoids connection blocks from external maps.",
+    "● Datos y mapa externos · WoW Forever": "● External data and map · WoW Forever",
+    "🧭 Leyenda rápida": "🧭 Quick legend",
+    "Reparación": "Repairs",
+    "Vuelos": "Flight paths",
+    "Posadas": "Inns",
+    "Subastas": "Auction houses",
+    "Entrenadores": "Trainers",
+    "Vendedores": "Vendors",
+    "Mazmorras": "Dungeons",
+    "Minerales/Hierbas": "Ore/Herbs",
+    "Colores orientativos de esta guía; los iconos y colores exactos dependen de la capa del mapa.": "The colors in this guide are indicative; exact icons and colors depend on the map layer.",
+    "🔧 Servicios que buscar": "🔧 Services to look for",
+    "⚒ Reparadores": "⚒ Repair vendors",
+    "Para reparar armas y armadura. Activa “Repair vendors”.": "Repair weapons and armor. Enable “Repair vendors”.",
+    "🏦 Banco y subastas": "🏦 Bank and auction houses",
+    "Guardar objetos, comprar y vender materiales.": "Store items, and buy or sell materials.",
+    "✈ Maestros de vuelo": "✈ Flight masters",
+    "Conectar rutas entre zonas y ciudades.": "Connect routes between zones and cities.",
+    "🧪 Profesiones": "🧪 Professions",
+    "Entrenadores de Minería, Ingeniería y demás oficios.": "Trainers for Mining, Engineering and other professions.",
+    "🍺 Posadas y buzones": "🍺 Inns and mailboxes",
+    "Descansar, establecer hogar y recoger correo.": "Rest, set your home location and collect mail.",
+    "🗺 Cómo usar el mapa": "🗺 How to use the map",
+    "Busca una zona, NPC o ciudad en el buscador del mapa.": "Search for a zone, NPC or city using the map search.",
+    "Activa “Repair vendors” para localizar reparadores.": "Enable “Repair vendors” to find repair vendors.",
+    "Activa “Flight masters”, “Dungeons”, “Trainers” o “Ore”.": "Enable “Flight masters”, “Dungeons”, “Trainers” or “Ore”.",
+    "Pulsa un marcador para ver nombre y detalles.": "Click a marker to see its name and details.",
+    "Usa el planificador de rutas si está disponible.": "Use the route planner if available.",
+    "Al abrir el mapa externo podrás activar y desactivar sus capas desde su propio panel.": "When you open the external map, you can toggle its layers in its own control panel.",
+    "🌍 Mapa interactivo de Azeroth": "🌍 Interactive map of Azeroth",
+    "Kalimdor · Reinos del Este · Zonas y servicios": "Kalimdor · Eastern Kingdoms · Zones and services",
+    "Pantalla completa ↗": "Full screen ↗",
+    "Azeroth • Classic+": "Azeroth • Classic+",
+    "Tu aventura empieza aquí": "Your adventure starts here",
+    "El mapa de WoW Forever bloquea la carga dentro de páginas externas. Ábrelo directamente para usar el mapa real con zoom, buscador, rutas y marcadores de servicios.": "The WoW Forever map blocks loading inside external pages. Open it directly to use the live map with zoom, search, routes and service markers.",
+    "🌍 Abrir mapa interactivo ↗": "🌍 Open interactive map ↗",
+    "Consultar Atlas Forever ↗": "View Forever Atlas ↗",
+    "Se abre en una pestaña nueva porque el proveedor del mapa impide la inserción mediante iframe. El mapa conserva todas sus funciones en su web original.": "It opens in a new tab because the map provider blocks embedding via iframe. The map keeps all its features on its original website.",
+    "🛠 Reparadores y servicios": "🛠 Repair vendors and services",
+    "Reparación, bancos, subastas, buzones y vendedores.": "Repairs, banks, auction houses, mailboxes and vendors.",
+    "⛏ Minería y herboristería": "⛏ Mining and herbalism",
+    "Filtra nodos de mena y hierbas por tipo.": "Filter ore and herb nodes by type.",
+    "📍 NPC y entrenadores": "📍 NPCs and trainers",
+    "Buscador alternativo de NPC, profesiones y clases.": "Alternative search for NPCs, professions and classes.",
+    "🏘 Mapas de ciudades": "🏘 City maps",
+    "Localiza NPC concretos dentro de pueblos y capitales.": "Find specific NPCs in towns and capital cities.",
+    "Hecho por Caaba · Proyecto comunitario no oficial. World of Warcraft y sus recursos pertenecen a sus respectivos titulares. Las ubicaciones pueden variar; algunos marcadores proceden de datos Classic y no de avistamientos confirmados en Forever.": "Unofficial community project. World of Warcraft and its assets belong to their respective owners. Locations may vary; some markers come from Classic data and are not confirmed sightings in Forever.",
+    "Atlas oficial Forever ↗": "Official Forever Atlas ↗",
+    "Abrir mapa completo ↗": "Open full map ↗"
+  };
+
+  const spanish = new Set(Object.keys(translations));
+  const originals = new WeakMap();
+
+  function setLanguage(lang) {
+    const english = lang === "en";
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      if (!originals.has(node)) originals.set(node, node.nodeValue);
+      const original = originals.get(node);
+      const trimmed = original.trim();
+      if (!trimmed) continue;
+      let translated = english ? translations[trimmed] : trimmed;
+      if (translated) {
+        const leading = original.match(/^\s*/)[0];
+        const trailing = original.match(/\s*$/)[0];
+        node.nodeValue = leading + translated + trailing;
+      }
+    }
+    document.documentElement.lang = english ? "en" : "es";
+    document.title = english ? "Azeroth Atlas — WoW Forever" : "Azeroth Atlas — WoW Forever";
+    document.getElementById("lang-es").classList.toggle("active", !english);
+    document.getElementById("lang-en").classList.toggle("active", english);
+    try { localStorage.setItem("azeroth-atlas-language", lang); } catch (e) {}
+  }
+
+  document.getElementById("lang-es").addEventListener("click", () => setLanguage("es"));
+  document.getElementById("lang-en").addEventListener("click", () => setLanguage("en"));
+  let saved = "es";
+  try { saved = localStorage.getItem("azeroth-atlas-language") || "es"; } catch (e) {}
+  setLanguage(saved);
+})();
+</script>
+</body></html>
