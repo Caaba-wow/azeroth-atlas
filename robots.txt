@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://caaba-wow.github.io/azeroth-atlas/sitemap.xml
